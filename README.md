@@ -13,8 +13,15 @@
 ![language](https://img.shields.io/badge/menu-Thai-2d4a8a)
 
 ### [⬇️ ดาวน์โหลด GenericModConfigMenu.zip](https://github.com/MaoMaoX01/GenericModConfigMenu-for-switch/raw/main/GenericModConfigMenu.zip)
-
 แตกไฟล์แล้วได้โฟลเดอร์ `GenericModConfigMenu` พร้อม `Content` และ `Mod` ที่ว่างเปล่า
+
+### [⬇️ ดาวน์โหลด Content.zip](https://drive.google.com/file/d/1vi1uxdBVJBPG0mKpzKsxj7Cz6ey5cdh1/view?usp=drive_link)
+แตกไฟล์แล้วใส่ในโฟลเดอร์ Content ของ GenericModConfigMenu
+
+### [⬇️ ดาวน์โหลด [CP] Stardew Valley - THAI]([https://drive.google.com/file/d/1vi1uxdBVJBPG0mKpzKsxj7Cz6ey5cdh1/view?usp=drive_link](https://drive.google.com/file/d/1Zaj4jdOodrFtjKRGFOB83wtRbqnVw5wi/view?usp=drive_link))
+แตกไฟล์แล้วใส่ในโฟลเดอร์ Mod ของ GenericModConfigMenu
+
+
 
 [ฟีเจอร์](#-ฟีเจอร์) • [วิธีใช้](#-วิธีใช้) • [ตำแหน่งไฟล์](#-ไฟล์ต้องอยู่ตรงไหน) • [ชนิดมอด](#-มอดแบบไหนใช้ได้) • [ภาษาไทย](#-มอดภาษาไทย) • [ข้อจำกัด](#-ข้อจำกัด)
 
@@ -41,24 +48,22 @@
 ## 📋 สิ่งที่ต้องมี
 
 - Nintendo Switch ที่ลง **Atmosphère** และเปิด Homebrew Menu ได้
-- เกม Stardew Valley และไฟล์ `Content` ที่ดึงจาก**เกมของคุณเอง** (เช่นใช้ nxdumptool)
+- เกม Stardew Valley และไฟล์ `Content`
 - มอด **Content Patcher**
-
-> [!IMPORTANT]
-> repo นี้ไม่มีไฟล์เกมและไม่มีมอดของคนอื่นแนบมา
 
 ## 🚀 วิธีใช้
 
 **เตรียมไฟล์ (บนคอม)**
 
 1. ดาวน์โหลดและแตก `GenericModConfigMenu.zip` แล้วก็อปโฟลเดอร์ `GenericModConfigMenu` ไปไว้ใน `SD Card\switch\` แล้วใส่ไฟล์เกมของคุณใน `Content\`
-2. แตก .zip ของมอด แล้วใส่ทั้งโฟลเดอร์ใน `Mod\`
+2. ใส่ไฟล์ Content ใน GenericModConfigMenu
+3. ใส่ไฟล์ Mod ใน GenericModConfigMenu
 
 **ใช้งาน (บน Switch)**
 
-3. ปิดเกม เปิดแอปจาก Homebrew Menu แล้วรอแอปเช็คมอดใหม่
-4. เลือกมอด ปรับการตั้งค่าและ Priority
-5. กด `-` **บันทึกลงเกม** รอจนเสร็จ (ห้ามปิดแอประหว่างทำ) แล้วกด `+` ออก
+4. เปิดแอป GenericModConfigMenu จาก Homebrew Menu แล้วรอแอปเช็คมอดใหม่
+5. เลือกมอด ปรับการตั้งค่าและ Priority
+6. กด `-` **บันทึกลงเกม** รอจนเสร็จ (ห้ามปิดแอประหว่างทำ) แล้วกด `+` ออก
 
 ### 🎮 ปุ่ม
 
@@ -84,8 +89,8 @@ SD Card\
 └─ switch\
    └─ GenericModConfigMenu\
       ├─ GenericModConfigMenu.nro     ตัวแอป
-      ├─ Content\                     ไฟล์จากเกมของคุณ
-      └─ Mod\                         ใส่มอดที่นี่
+      ├─ Content\                     ไฟล์ content ที่นี่
+      └─ Mod\                         ใส่ mod ที่นี่
          └─ [CP] ชื่อมอด\
             ├─ manifest.json
             ├─ content.json
@@ -127,12 +132,6 @@ SD Card\
 - รองรับ Content Patcher บางส่วน: `EditImage`, `Load`, `Include`
 - ยังไม่รองรับ `EditData`, `EditMap`, แผนที่ `.tmx` / `.tbin` และมอดที่ต้องใช้โปรแกรมบน PC
 - ภาพหลายฤดูที่ต้องรวมในไฟล์เดียว จะใช้ภาพฤดูใบไม้ผลิ
-
-**ผลทดสอบบนคอมกับมอด 30 ตัว**
-
-| ใช้ได้เต็ม | บางส่วน | ใช้ไม่ได้ |
-|:-:|:-:|:-:|
-| 🟢 12 | 🟡 12 | 🔴 6 |
 
 ---
 
