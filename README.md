@@ -18,7 +18,7 @@
 ### [⬇️ ดาวน์โหลด Content.zip](https://drive.google.com/file/d/1vi1uxdBVJBPG0mKpzKsxj7Cz6ey5cdh1/view?usp=drive_link)
 แตกไฟล์แล้วใส่ในโฟลเดอร์ Content ของ GenericModConfigMenu
 
-### [⬇️ ดาวน์โหลด [CP] Stardew Valley - THAI]([https://drive.google.com/file/d/1vi1uxdBVJBPG0mKpzKsxj7Cz6ey5cdh1/view?usp=drive_link](https://drive.google.com/file/d/1Zaj4jdOodrFtjKRGFOB83wtRbqnVw5wi/view?usp=drive_link))
+### [⬇️ ดาวน์โหลด [CP] Stardew Valley - THAI](https://drive.google.com/file/d/1Zaj4jdOodrFtjKRGFOB83wtRbqnVw5wi/view?usp=drive_link)
 แตกไฟล์แล้วใส่ในโฟลเดอร์ Mod ของ GenericModConfigMenu
 
 
@@ -134,13 +134,3 @@ SD Card\
 - ภาพหลายฤดูที่ต้องรวมในไฟล์เดียว จะใช้ภาพฤดูใบไม้ผลิ
 
 ---
-
-<div align="center">
-<sub>
-
-แอปโฮมบรูว์แฟนเมดโดย **MaoMaoX** ไม่ใช่มอด Generic Mod Config Menu บน PC และไม่เกี่ยวข้องกับ ConcernedApe หรือ Nintendo<br>
-Stardew Valley และภาพจากเกมเป็นของเจ้าของลิขสิทธิ์ ใช้ด้วยความเสี่ยงของคุณเอง และสำรองข้อมูลก่อนใช้<br>
-[ส่วนประกอบของผู้อื่น](licenses/THIRD-PARTY.md)
-
-</sub>
-</div>
