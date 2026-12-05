@@ -21,7 +21,7 @@
 ### [⬇️ ดาวน์โหลด [CP] Stardew Valley - THAI](https://drive.google.com/file/d/1Zaj4jdOodrFtjKRGFOB83wtRbqnVw5wi/view?usp=drive_link)
 แตกไฟล์แล้วใส่ในโฟลเดอร์ Mod ของ GenericModConfigMenu
 
-
+---
 
 [ฟีเจอร์](#-ฟีเจอร์) • [วิธีใช้](#-วิธีใช้) • [ตำแหน่งไฟล์](#-ไฟล์ต้องอยู่ตรงไหน) • [ชนิดมอด](#-มอดแบบไหนใช้ได้) • [ภาษาไทย](#-มอดภาษาไทย) • [ข้อจำกัด](#-ข้อจำกัด)
 
